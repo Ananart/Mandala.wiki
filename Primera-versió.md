@@ -1,4 +1,5 @@
 En el primer cas, el dibuix es crea a base de línies:
+
 ` line(-50,-20,amplada,150);
   line(0,0,amplada, 150);
   line(10,10,amplada,90);
