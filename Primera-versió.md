@@ -20,3 +20,4 @@ Les línies es creen en el centre del canvas i canvien de color aleatoriament am
 
 ![Mandala inicial](https://github.com/Ananart/Mandala/blob/master/0-a.png)
 ![](https://github.com/Ananart/Mandala/blob/master/0-b.png)
+
